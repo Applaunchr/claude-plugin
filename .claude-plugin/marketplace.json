@@ -1,0 +1,12 @@
+{
+  "name": "applaunchr",
+  "description": "The Applaunchr plugin for Claude Code.",
+  "owner": { "name": "Applaunchr" },
+  "plugins": [
+    {
+      "name": "applaunchr",
+      "source": "./",
+      "description": "Build the MVP of your Applaunchr idea with Claude Code, from its build brief to a running core loop."
+    }
+  ]
+}

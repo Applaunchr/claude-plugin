@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "applaunchr": {
+      "type": "http",
+      "url": "https://mcp.applaunchr.ai/mcp"
+    }
+  }
+}

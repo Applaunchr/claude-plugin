@@ -1,0 +1,6 @@
+{
+  "name": "applaunchr",
+  "version": "0.1.0",
+  "description": "Build the MVP of your Applaunchr idea with Claude Code, from its build brief to a running core loop.",
+  "author": { "name": "Applaunchr", "url": "https://applaunchr.ai" }
+}
