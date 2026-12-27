@@ -12,11 +12,13 @@ Use the latest Claude Code. Paste this into it and press Enter:
 
 ## Build an idea
 
-Open an empty folder in Claude Code and paste the prompt from your idea's Build section in Applaunchr. It looks like this:
+Open an empty folder in Claude Code and paste the prompt from your idea's Build section in Applaunchr. Or name the idea yourself:
 
 ```
-Use the Applaunchr plugin to build idea 12, My Idea.
+Use the Applaunchr plugin to build my dog walking app.
 ```
+
+The name doesn't have to be exact. If more than one idea could fit, Claude asks which you mean.
 
 The first time, Claude opens your browser so you can sign in to Applaunchr.
 

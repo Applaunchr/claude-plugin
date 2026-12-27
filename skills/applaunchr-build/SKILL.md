@@ -1,6 +1,6 @@
 ---
 name: applaunchr-build
-description: Build the MVP of an Applaunchr idea from its build brief, from an empty folder to a running core loop. Use when the user asks to build, start, or continue an Applaunchr idea, names an idea by its Applaunchr id, or works in a folder whose BUILD.md came from Applaunchr.
+description: Build the MVP of an Applaunchr idea from its build brief, from an empty folder to a running core loop. Use when the user asks to build, start, or continue an Applaunchr idea, names or describes one of their Applaunchr ideas, or works in a folder whose BUILD.md came from Applaunchr.
 ---
 
 # Build an Applaunchr idea
@@ -11,8 +11,12 @@ Work through the steps in order. Steps 1 and 3 stop for the founder. Do not writ
 
 ## 1. Confirm the idea and the folder
 
-- If the founder gave an idea id, use it. Otherwise call `list_ideas` and ask which one.
-- Call `get_build_brief` with that id. If its title is not the one the founder named, stop and ask.
+- If the prompt has an idea id, use it. Otherwise call `list_ideas` and match what the founder said against the titles and descriptions. Expect misspellings, half-remembered names, and loose descriptions.
+  - One idea clearly fits: use it, and start your reply by naming it, so a wrong match is easy to catch.
+  - More than one could fit: ask which, listing only those, each with a few words on what it is.
+  - None fits, or they named none: show their ideas and ask. Do not settle for the closest one.
+- Founders know their ideas by name. Use the title when you talk to them, not the id.
+- Call `get_build_brief` with the id. If its title is clearly a different idea from the one the founder named, stop and ask.
 - If the brief says it is not ready, tell the founder the reason and that they can finish that in Applaunchr, then stop. Do not interview them to fill the gap, and do not invent an MVP.
 - If the tools are missing or sign-in fails, tell the founder to run `/mcp`, choose applaunchr, and sign in. Do not build from memory or from the idea's title.
 
