@@ -16,7 +16,49 @@ That gives you a **build brief**: what to build, who it's for, and what to leave
 
 ## Install the plugin
 
-You need the latest [Claude Code](https://code.claude.com/docs/en/setup), in the terminal, the desktop app or VS Code. Paste this into it and press Enter:
+You need the latest version of Claude Code. Follow the steps for the app you use it in. If you're new to it, start with the desktop app.
+
+### Desktop app
+
+1. [Get the desktop app](https://claude.com/download) if you don't have it.
+2. **[Add Applaunchr to Claude](https://claude.ai/customize/plugins/new?marketplace=applaunchr/claude-plugin&plugin=applaunchr)**. This opens Claude in your browser. Sign in with the account you use in the desktop app.
+3. Turn on **Sync automatically**, then choose **Sync**.
+4. Choose **+** next to Applaunchr. If Claude shows a warning, read it, then choose **Continue**.
+5. Next to applaunchr, choose **Connect** and sign in to Applaunchr.
+
+<details>
+<summary>Link not working? Add it from the desktop app</summary>
+
+1. In the Code tab, paste this and press Enter. The Plugins screen opens.
+
+   ```
+   /plugin
+   ```
+
+2. Choose **Find and add more plugins**.
+3. Choose **Add**, then **Add marketplace**, and paste this:
+
+   ```
+   applaunchr/claude-plugin
+   ```
+
+4. Carry on from step 3 above.
+
+</details>
+
+### VS Code
+
+[Get the VS Code extension](https://code.claude.com/docs/en/vs-code), then paste this into Claude Code and press Enter:
+
+```
+/plugin install applaunchr --marketplace applaunchr/claude-plugin
+```
+
+If it asks to add the marketplace, accept. Then choose **Install for you**.
+
+### Terminal
+
+[Install Claude Code](https://code.claude.com/docs/en/setup), then paste this into Claude Code and press Enter:
 
 ```
 /plugin install applaunchr --marketplace applaunchr/claude-plugin
@@ -24,13 +66,13 @@ You need the latest [Claude Code](https://code.claude.com/docs/en/setup), in the
 
 ## Build it
 
-Open an empty folder in Claude Code and tell it which idea to build:
+Start a new session in an empty folder and tell Claude which idea to build:
 
 ```
 Use the Applaunchr plugin to build my dog walking app.
 ```
 
-The name doesn't have to be exact. If more than one of your ideas could fit, Claude asks which you mean. The first time, your browser opens so you can sign in to Applaunchr.
+The name doesn't have to be exact. If more than one of your ideas could fit, Claude asks which you mean. If you haven't signed in to Applaunchr yet, your browser opens so you can.
 
 Claude then:
 
